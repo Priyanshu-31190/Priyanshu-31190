@@ -31,16 +31,13 @@
 - **Database:** MongoDB, MongoDB Atlas
 - **Also:** C, C++, and a graphic design background that helps me create clean, user-friendly interfaces
 
-## 📊 GitHub Stats
+## 💡 What I Focus On
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Priyanshu-31190&show_icons=true&theme=tokyonight&hide_border=true" alt="Priyanshu's GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanshu-31190&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Priyanshu-31190&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
+- Building responsive, user-friendly web interfaces
+- Designing REST APIs with Node.js and Express
+- Working with MongoDB and Mongoose
+- Writing clean, organised code with clear documentation
+- Exploring practical projects in Python and C++
 
 ---
 
