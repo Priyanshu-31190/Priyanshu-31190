@@ -1,20 +1,26 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Priyanshu+Raj&font=Fira+Code&weight=600&center=true&width=480&height=55&color=FFF68F&vCenter=true&pause=1000&size=40" alt="Priyanshu Raj" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Aspiring+Full+Stack+Developer;MERN+Stack+Developer;UI-Focused+Interface+Builder;Photography+Enthusiast&font=Fira+Code&center=true&width=560&height=45&color=F75C7E&vCenter=true&pause=1000&size=22" alt="Aspiring Full Stack Developer" />
-</p>
+  <p>
+    <img src="https://readme-typing-svg.demolab.com/?lines=Priyanshu+Raj&font=Fira+Code&weight=600&center=true&width=480&height=55&color=FFF68F&vCenter=true&pause=1000&size=40" alt="Priyanshu Raj" />
+  </p>
 
-<p align="center">
-  <em>Design. Develop. Deliver.</em>
-</p>
+  <p>
+    <img src="https://readme-typing-svg.demolab.com/?lines=Aspiring+Full+Stack+Developer;MERN+Stack+Developer;UI-Focused+Interface+Builder;Photography+Enthusiast&font=Fira+Code&center=true&width=600&height=50&color=F75C7E&vCenter=true&pause=1000&size=24" alt="Aspiring Full Stack Developer" />
+  </p>
+
+  <p>
+    <em>Design. Develop. Deliver.</em>
+  </p>
+
+</div>
 
 <br>
 
 ---
 
 <br>
+
+<div>
 
 ## Community ❤️
 
@@ -27,11 +33,15 @@
 
 </div>
 
+</div>
+
 <br>
 
 ---
 
 <br>
+
+<div>
 
 ## 🛠️ Tech Stack
 
@@ -57,11 +67,15 @@
 - **Database:** MongoDB, MongoDB Atlas
 - **Also:** C, C++, and a graphic design background that helps me create clean, user-friendly interfaces
 
+</div>
+
 <br>
 
 ---
 
 <br>
+
+<div>
 
 ## 💡 What I Focus On
 
@@ -72,6 +86,8 @@
 - Working with MongoDB and Mongoose
 - Writing clean, organised code with clear documentation
 - Exploring practical projects in Python and C++
+
+</div>
 
 <br>
 
