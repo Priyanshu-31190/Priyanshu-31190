@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0A66C2&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Priyanshu+Raj;Aspiring+Full+Stack+Developer;MERN+Stack+%7C+MCA+Student;Building+Lens%26Light" alt="Priyanshu Raj" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0A66C2&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Priyanshu+Raj;Aspiring+Full+Stack+Developer;MERN+Stack+Developer;React+%E2%80%A2+Node.js+%E2%80%A2+MongoDB" alt="Priyanshu Raj" />
 
-**MCA student at SRM University Delhi-NCR · Building full-stack products with the MERN stack · Photography through Lens&Light**
+**Full-stack development with the MERN stack · Clean, user-friendly interfaces · Photography**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu31190)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_lens_andlight_/)
@@ -10,18 +10,6 @@
 </div>
 
 ---
-
-## 🚀 Featured Project
-
-### 📸 [Lens&Light](https://github.com/Priyanshu-31190/lens-and-light)
-
-A Pinterest-style photography and wallpaper platform, built as my first professional full-stack project.
-
-- Separate **client/server** architecture
-- Backend connected to **MongoDB Atlas** with a functioning API
-- Category browsing, user submissions, and admin accept/reject moderation
-- Photography portfolio: [@_lens_andlight_](https://www.instagram.com/_lens_andlight_/) — 225+ published posts
-- Status: in progress, not deployed yet
 
 ## 🛠️ Tech Stack
 
@@ -41,7 +29,7 @@ A Pinterest-style photography and wallpaper platform, built as my first professi
 - **Frontend:** React, JavaScript, HTML, CSS
 - **Backend:** Node.js, Express.js, REST APIs
 - **Database:** MongoDB, MongoDB Atlas
-- **Also:** C, C++, and a graphic design background that helps me build clean, user-friendly interfaces
+- **Also:** C, C++, and a graphic design background that helps me create clean, user-friendly interfaces
 
 ## 📊 GitHub Stats
 
@@ -58,6 +46,6 @@ A Pinterest-style photography and wallpaper platform, built as my first professi
 
 <div align="center">
 
-**Open to full stack / MERN internship opportunities** — I want to contribute to real products and keep learning by building.
+**Open to full stack / MERN internship opportunities** — I want to contribute to real products and keep learning through hands-on development.
 
 </div>
