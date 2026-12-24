@@ -14,17 +14,9 @@
 
 </div>
 
-<br>
-
----
-
-<br>
-
 <div>
 
 ## Community ❤️
-
-<br>
 
 <div align="center">
 
@@ -35,17 +27,9 @@
 
 </div>
 
-<br>
-
----
-
-<br>
-
 <div>
 
 ## 🛠️ Tech Stack
-
-<br>
 
 <div align="center">
 
@@ -60,8 +44,6 @@
 
 </div>
 
-<br>
-
 - **Frontend:** React, JavaScript, HTML, CSS
 - **Backend:** Node.js, Express.js, REST APIs
 - **Database:** MongoDB, MongoDB Atlas
@@ -69,17 +51,9 @@
 
 </div>
 
-<br>
-
----
-
-<br>
-
 <div>
 
 ## 💡 What I Focus On
-
-<br>
 
 - Building responsive, user-friendly web interfaces
 - Designing REST APIs with Node.js and Express
@@ -88,8 +62,6 @@
 - Exploring practical projects in Python and C++
 
 </div>
-
-<br>
 
 <details>
 <summary><strong>📊 GitHub Stats</strong></summary>
@@ -106,12 +78,6 @@
 </div>
 
 </details>
-
-<br>
-
----
-
-<br>
 
 <div align="center">
 
