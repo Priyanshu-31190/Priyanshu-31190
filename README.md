@@ -1,14 +1,24 @@
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Priyanshu+Raj&font=Fira+Code&weight=600&center=true&width=480&height=55&color=FFF68F&vCenter=true&pause=1000&size=40" alt="Priyanshu Raj" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0A66C2&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Priyanshu+Raj;Aspiring+Full+Stack+Developer;MERN+Stack+Developer;React+%E2%80%A2+Node.js+%E2%80%A2+MongoDB" alt="Priyanshu Raj" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Aspiring+Full+Stack+Developer;MERN+Stack+Developer;UI-Focused+Interface+Builder;Photography+Enthusiast&font=Fira+Code&center=true&width=560&height=45&color=F75C7E&vCenter=true&pause=1000&size=22" alt="Aspiring Full Stack Developer" />
+</p>
 
-*Design. Develop. Deliver.*
+<p align="center">
+  <em>Design. Develop. Deliver.</em>
+</p>
 
-</div>
+<br>
 
 ---
 
+<br>
+
 ## Community ❤️
+
+<br>
 
 <div align="center">
 
@@ -17,9 +27,15 @@
 
 </div>
 
+<br>
+
 ---
 
+<br>
+
 ## 🛠️ Tech Stack
+
+<br>
 
 <div align="center">
 
@@ -34,18 +50,30 @@
 
 </div>
 
+<br>
+
 - **Frontend:** React, JavaScript, HTML, CSS
 - **Backend:** Node.js, Express.js, REST APIs
 - **Database:** MongoDB, MongoDB Atlas
 - **Also:** C, C++, and a graphic design background that helps me create clean, user-friendly interfaces
 
+<br>
+
+---
+
+<br>
+
 ## 💡 What I Focus On
+
+<br>
 
 - Building responsive, user-friendly web interfaces
 - Designing REST APIs with Node.js and Express
 - Working with MongoDB and Mongoose
 - Writing clean, organised code with clear documentation
 - Exploring practical projects in Python and C++
+
+<br>
 
 <details>
 <summary><strong>📊 GitHub Stats</strong></summary>
@@ -63,7 +91,11 @@
 
 </details>
 
+<br>
+
 ---
+
+<br>
 
 <div align="center">
 
