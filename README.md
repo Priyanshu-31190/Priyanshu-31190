@@ -2,8 +2,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0A66C2&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Priyanshu+Raj;Aspiring+Full+Stack+Developer;MERN+Stack+Developer;React+%E2%80%A2+Node.js+%E2%80%A2+MongoDB" alt="Priyanshu Raj" />
 
-**Full-stack development with the MERN stack · Clean, user-friendly interfaces · Photography**
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu31190)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_lens_andlight_/)
 
@@ -38,6 +36,22 @@
 - Working with MongoDB and Mongoose
 - Writing clean, organised code with clear documentation
 - Exploring practical projects in Python and C++
+
+<details>
+<summary><strong>📊 GitHub Stats</strong></summary>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Priyanshu-31190&show_icons=true&theme=tokyonight&hide_border=true" alt="Priyanshu's GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanshu-31190&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Priyanshu-31190&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+</details>
 
 ---
 
