@@ -1,11 +1,11 @@
 <div align="center">
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com/?lines=Priyanshu+Raj&font=Fira+Code&weight=600&center=true&width=480&height=55&color=FFF68F&vCenter=true&pause=1000&size=40" alt="Priyanshu Raj" />
+    <img src="https://readme-typing-svg.demolab.com/?lines=Priyanshu+Raj&font=Fira+Code&weight=600&center=true&width=480&height=75&color=FFF68F&vCenter=true&pause=1000&size=40" alt="Priyanshu Raj" />
   </p>
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com/?lines=Aspiring+Full+Stack+Developer;MERN+Stack+Developer;UI-Focused+Interface+Builder;Photography+Enthusiast&font=Fira+Code&center=true&width=600&height=50&color=F75C7E&vCenter=true&pause=1000&size=24" alt="Aspiring Full Stack Developer" />
+    <img src="https://readme-typing-svg.demolab.com/?lines=Aspiring+Full+Stack+Developer;MERN+Stack+Developer;UI-Focused+Interface+Builder;Photography+Enthusiast&font=Fira+Code&center=true&width=600&height=60&color=F75C7E&vCenter=true&pause=1000&size=24" alt="Aspiring Full Stack Developer" />
   </p>
 
   <p>
