@@ -22,6 +22,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu31190)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_lens_andlight_/)
+[![PersonalInstagram@priyanshu_31190](https://img.shields.io/badge/Personal_Instagram-@priyanshu__31190-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/priyanshu_31190)
 
 </div>
 
