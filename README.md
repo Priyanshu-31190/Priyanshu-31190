@@ -1,7 +1,7 @@
 <div align="center">
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com/?lines=Priyanshu+Raj&font=Fira+Code&weight=600&center=true&width=480&height=75&color=FFF68F&vCenter=true&pause=1000&duration=3000&size=40" alt="Priyanshu Raj" />
+    <img src="https://readme-typing-svg.demolab.com/?lines=Priyanshu+Raj;Priyanshu+Raj;Priyanshu+Raj;Priyanshu+Raj&font=Fira+Code&weight=600&center=true&width=480&height=75&color=FFF68F&vCenter=true&pause=1000&duration=3000&size=40" alt="Priyanshu Raj" />
   </p>
 
   <p>
@@ -21,8 +21,8 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu31190)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_lens_andlight_/)
-[![PersonalInstagram@priyanshu_31190](https://img.shields.io/badge/Personal_Instagram-@priyanshu__31190-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/priyanshu_31190)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/priyanshu_31190)
+[![PhotoAlbum](https://img.shields.io/badge/PhotoAlbum-833AB4?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_lens_andlight_/)
 
 </div>
 
